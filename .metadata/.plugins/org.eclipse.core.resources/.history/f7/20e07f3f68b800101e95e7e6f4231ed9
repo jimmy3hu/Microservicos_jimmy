@@ -1,0 +1,35 @@
+package com.example.demo.Modelo;
+
+import jakarta.persistence.*;
+
+
+@Entity
+@Table(name = "Proveedor")
+public class CProveedor {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    // Código de proveedor
+    @Column(columnDefinition = "int")
+	int codpro;	
+    //numero de ruc
+    @Column(columnDefinition = "varchar(11)", nullable = false)
+	String rucpro;
+    //razon social
+    @Column(columnDefinition = "varchar(200)", nullable = false)
+	String rzpro;
+    //dirección
+    @Column(columnDefinition = "varchar(80)", nullable = false)
+	String dirpro;
+    // telefono
+    @Column(columnDefinition = "varchar(20)", nullable = true)
+	String telpro;
+    
+
+    // Constructores
+    
+    
+    // Getters y Setters
+    
+
+}

@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-RestChHApplication<RestChH>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.demo.RestChHApplication",
+            "projectName": "RestChH",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

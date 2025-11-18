@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+D:\Quinto ciclo de FRONT END\Desarrollo de Servicios Web\pruebas parcial\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
